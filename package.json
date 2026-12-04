@@ -67,7 +67,7 @@
   },
   "overrides": {
     "typedoc": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.8"
     },
     "qs": "^6.16.1",
     "@grpc/grpc-js": "^1.14.5",
