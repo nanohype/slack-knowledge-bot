@@ -71,7 +71,7 @@
     },
     "qs": "^6.17.1",
     "@grpc/grpc-js": "^1.14.7",
-    "protobufjs": "^7.6.6",
+    "protobufjs": "^8.8.1",
     "vite": "^8.4.1",
     "esbuild": "^0.28.2",
     "body-parser": "^2.4.0",
