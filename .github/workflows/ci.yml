@@ -258,7 +258,7 @@ jobs:
       - name: Install Helm
         uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e # v5
         with:
-          version: v4.3.2
+          version: v4.3.3
 
       - name: Helm lint chart
         run: helm lint chart
@@ -319,7 +319,7 @@ jobs:
           print(f"ok  {checked} DNS egress rule(s) scope to kube-dns, not to a whole namespace")
           EOF
       - name: Assert no unfilled sentinels in rendered output
-        uses: nanohype/nanohype/.github/actions/render-assert@3ff92f1fb597aead7a0a67248fb9ebbdbcff2f8a # main
+        uses: nanohype/nanohype/.github/actions/render-assert@871debb083aa5bafca680341674ebf10d623c278 # main
         with:
           manifests: rendered
 
@@ -415,7 +415,7 @@ jobs:
     # than a budget.
     services:
       redis:
-        image: redis:8-alpine@sha256:71885d8cc6e42f2bc0aa2eb853bfc4be200b5108a46ac50e117ae1df0531fb80
+        image: redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
         ports:
           - 6379:6379
         # Without this the job can reach the step before the server accepts
